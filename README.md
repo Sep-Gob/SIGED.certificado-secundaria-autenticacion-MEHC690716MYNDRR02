@@ -1,0 +1,2 @@
+# SIGED.certificado-secundaria-autenticacion-MEHC690716MYNDRR02
+MEHC690716MYNDRR02
